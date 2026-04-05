@@ -1,0 +1,2 @@
+# servidor
+Só os amigos
